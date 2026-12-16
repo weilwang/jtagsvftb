@@ -3,5 +3,8 @@ Use file IO to read  a jtag svf file named as demotdr.svf and create demotdr.csv
  Consolidate repeat rows by ignoring step number when mask is not 1 followed by updating the step and repeat columns.
 Please have STATE RESET handled, as well as STATE IDLE handled, in additional need to handle ENDIR IDLE, and ENDDR IDLE,
 Please have trst off value 1, tdi default 0, tdo default 0, mask default 0. Note that the TDI TDO MASK values are little endian. 
-In additional, when traverse from RTI to SHIFTIR, it takes TMS 4 steps of 1100, when traverse from RTI to SHIFTDR, it takes TMS 3 steps of 100. while traverse from SHIFTIR to RTI, it takes TMS 3 steps of 110, when traverse from SHIFTDR to RTI, it takes TMS 3 steps of 110.
+In additional, when traverse from RTI to SHIFTIR, it takes TMS 4 steps of 1100, 
+when traverse from RTI to SHIFTDR, it takes TMS 3 steps of 100. 
+while traverse from SHIFTIR to RTI, it takes TMS 3 steps of 110, 
+when traverse from SHIFTDR to RTI, it takes TMS 3 steps of 110.
 tms should be 0 during shift.
